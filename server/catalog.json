@@ -1,0 +1,3151 @@
+{
+  "generatedAt": null,
+  "cliPath": "",
+  "version": "douyin-open-cli version 1.0.6",
+  "commands": [
+    {
+      "path": [
+        "auth",
+        "login"
+      ],
+      "label": "扫码登录",
+      "group": "auth",
+      "groupLabel": "授权管理",
+      "icon": "KeyRound",
+      "access": "write",
+      "risk": "medium",
+      "id": "auth.login",
+      "title": "授权管理 / 扫码登录",
+      "summary": "Log in by scanning the QR code with Douyin. The CLI always requests all registered scopes.",
+      "flags": [
+        {
+          "flag": "begin",
+          "type": "bool",
+          "description": "Start non-blocking login",
+          "internal": false
+        },
+        {
+          "flag": "complete",
+          "type": "bool",
+          "description": "Check pending login once",
+          "internal": false
+        },
+        {
+          "flag": "force",
+          "type": "bool",
+          "description": "Request new authorization",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for login",
+          "internal": true
+        },
+        {
+          "flag": "key-dir",
+          "type": "string",
+          "description": "Optional device PEM directory",
+          "internal": false
+        },
+        {
+          "flag": "no-wait",
+          "type": "bool",
+          "description": "Alias for --begin",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        }
+      ]
+    },
+    {
+      "path": [
+        "auth",
+        "status"
+      ],
+      "label": "登录状态",
+      "group": "auth",
+      "groupLabel": "授权管理",
+      "icon": "KeyRound",
+      "access": "read",
+      "risk": "none",
+      "id": "auth.status",
+      "title": "授权管理 / 登录状态",
+      "summary": "Authorization status",
+      "flags": [
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for status",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        }
+      ]
+    },
+    {
+      "path": [
+        "auth",
+        "logout"
+      ],
+      "label": "退出登录",
+      "group": "auth",
+      "groupLabel": "授权管理",
+      "icon": "KeyRound",
+      "access": "write",
+      "risk": "medium",
+      "id": "auth.logout",
+      "title": "授权管理 / 退出登录",
+      "summary": "Authorization logout",
+      "flags": [
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for logout",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "list"
+      ],
+      "label": "作品列表",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "read",
+      "risk": "none",
+      "id": "video.list",
+      "title": "作品管理 / 作品列表",
+      "summary": "List published videos",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum results (1-30) (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "Business extension",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for list",
+          "internal": true
+        },
+        {
+          "flag": "max-time",
+          "type": "int",
+          "description": "Exclusive upper timestamp (defaults to now)",
+          "internal": false
+        },
+        {
+          "flag": "min-time",
+          "type": "int",
+          "description": "Inclusive lower timestamp in milliseconds",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "type",
+          "type": "string",
+          "description": "Media type filter",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "get"
+      ],
+      "label": "作品详情",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "read",
+      "risk": "none",
+      "id": "video.get",
+      "title": "作品管理 / 作品详情",
+      "summary": "Get video details",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for get",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "video-id",
+          "type": "int",
+          "description": "Positive numeric video-id",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "text"
+      ],
+      "label": "作品文稿",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "read",
+      "risk": "none",
+      "id": "video.text",
+      "title": "作品管理 / 作品文稿",
+      "summary": "Get video text",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for text",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "video-id",
+          "type": "int",
+          "description": "Positive numeric video-id",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "parse"
+      ],
+      "label": "文本解析",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "read",
+      "risk": "none",
+      "id": "video.parse",
+      "title": "作品管理 / 文本解析",
+      "summary": "Get video text",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for parse",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "video-id",
+          "type": "int",
+          "description": "Positive numeric video-id",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "upload"
+      ],
+      "label": "上传视频",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "write",
+      "risk": "high",
+      "id": "video.upload",
+      "title": "作品管理 / 上传视频",
+      "summary": "Upload video",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted request diagnostics",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "file",
+          "type": "string",
+          "description": "Video file",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for upload",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "retries",
+          "type": "int",
+          "description": "Upload retries before transmission (0-3) (default 2)",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "upload-image"
+      ],
+      "label": "上传封面",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "write",
+      "risk": "high",
+      "id": "video.upload-image",
+      "title": "作品管理 / 上传封面",
+      "summary": "Upload an image for a video cover",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Image parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted request diagnostics",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "file",
+          "type": "string",
+          "description": "Local image file (up to 300 MiB)",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for upload-image",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "video",
+        "publish"
+      ],
+      "label": "投稿发布",
+      "group": "video",
+      "groupLabel": "作品管理",
+      "icon": "Clapperboard",
+      "access": "write",
+      "risk": "critical",
+      "id": "video.publish",
+      "title": "作品管理 / 投稿发布",
+      "summary": "Publish video",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted request diagnostics",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "file",
+          "type": "string",
+          "description": "Video file",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for publish",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "retries",
+          "type": "int",
+          "description": "Upload retries before transmission (0-3) (default 2)",
+          "internal": false
+        },
+        {
+          "flag": "title",
+          "type": "string",
+          "description": "Video title",
+          "internal": false
+        },
+        {
+          "flag": "video-id",
+          "type": "string",
+          "description": "Uploaded encrypted video ID",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "search",
+        "all"
+      ],
+      "label": "综合搜索",
+      "group": "search",
+      "groupLabel": "搜索调研",
+      "icon": "Search",
+      "access": "read",
+      "risk": "none",
+      "id": "search.all",
+      "title": "搜索调研 / 综合搜索",
+      "summary": "Search Douyin all (V3)",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum results per page; actual limit is set by the service (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "cursor",
+          "type": "int",
+          "description": "Next cursor returned by the previous page",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "duration",
+          "type": "string",
+          "description": "Duration filter: empty=any, 0=under one minute, 1~5=one to five minutes, 5~10000=over five minutes",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for all",
+          "internal": true
+        },
+        {
+          "flag": "keyword",
+          "type": "string",
+          "description": "Search keyword",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "publish-time",
+          "type": "int",
+          "description": "Publish window: 0=any, 1=one day, 7=seven days, 180=half a year",
+          "internal": false
+        },
+        {
+          "flag": "search-id",
+          "type": "string",
+          "description": "Search ID returned by the first page; required for subsequent pages",
+          "internal": false
+        },
+        {
+          "flag": "sort-type",
+          "type": "int",
+          "description": "Sort order: 0=relevance, 1=likes, 2=newest",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "search",
+        "video"
+      ],
+      "label": "视频搜索",
+      "group": "search",
+      "groupLabel": "搜索调研",
+      "icon": "Search",
+      "access": "read",
+      "risk": "none",
+      "id": "search.video",
+      "title": "搜索调研 / 视频搜索",
+      "summary": "Search Douyin video (V3)",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum results per page; actual limit is set by the service (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "cursor",
+          "type": "int",
+          "description": "Next cursor returned by the previous page",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for video",
+          "internal": true
+        },
+        {
+          "flag": "keyword",
+          "type": "string",
+          "description": "Search keyword",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "publish-time",
+          "type": "int",
+          "description": "Publish window: 0=any, 1=one day, 7=seven days, 180=half a year",
+          "internal": false
+        },
+        {
+          "flag": "search-id",
+          "type": "string",
+          "description": "Search ID returned by the first page; required for subsequent pages",
+          "internal": false
+        },
+        {
+          "flag": "sort-type",
+          "type": "int",
+          "description": "Sort order: 0=relevance, 1=likes, 2=newest",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "search",
+        "image-text"
+      ],
+      "label": "图文搜索",
+      "group": "search",
+      "groupLabel": "搜索调研",
+      "icon": "Search",
+      "access": "read",
+      "risk": "none",
+      "id": "search.image-text",
+      "title": "搜索调研 / 图文搜索",
+      "summary": "Search Douyin image-text (V3)",
+      "flags": [
+        {
+          "flag": "content-type",
+          "type": "int",
+          "description": "Image-text posts only (fixed at 2) (default 2)",
+          "internal": false
+        },
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum results per page; actual limit is set by the service (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "cursor",
+          "type": "int",
+          "description": "Next cursor returned by the previous page",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for image-text",
+          "internal": true
+        },
+        {
+          "flag": "keyword",
+          "type": "string",
+          "description": "Search keyword",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "search-id",
+          "type": "string",
+          "description": "Search ID returned by the first page; required for subsequent pages",
+          "internal": false
+        },
+        {
+          "flag": "sort-type",
+          "type": "int",
+          "description": "Sort order: 0=relevance, 1=likes, 2=newest",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "search",
+        "users"
+      ],
+      "label": "用户搜索",
+      "group": "search",
+      "groupLabel": "搜索调研",
+      "icon": "Search",
+      "access": "read",
+      "risk": "none",
+      "id": "search.users",
+      "title": "搜索调研 / 用户搜索",
+      "summary": "Search Douyin users (V3)",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum results per page; actual limit is set by the service (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "cursor",
+          "type": "int",
+          "description": "Next cursor returned by the previous page",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "filter",
+          "type": "string",
+          "description": "Service-defined user search filter string",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for users",
+          "internal": true
+        },
+        {
+          "flag": "keyword",
+          "type": "string",
+          "description": "Search keyword",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "search-id",
+          "type": "string",
+          "description": "Search ID returned by the first page; required for subsequent pages",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "search",
+        "vision"
+      ],
+      "label": "以图搜图",
+      "group": "search",
+      "groupLabel": "搜索调研",
+      "icon": "Search",
+      "access": "read",
+      "risk": "none",
+      "id": "search.vision",
+      "title": "搜索调研 / 以图搜图",
+      "summary": "V3 image search with real mobile device context",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete public fields, with image as a local path (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted request diagnostics",
+          "internal": true
+        },
+        {
+          "flag": "device-context",
+          "type": "string",
+          "description": "JSON object of real mobile device fields (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for vision",
+          "internal": true
+        },
+        {
+          "flag": "image",
+          "type": "string",
+          "description": "Local image file",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "comment",
+        "list"
+      ],
+      "label": "评论列表",
+      "group": "comment",
+      "groupLabel": "评论互动",
+      "icon": "MessageSquare",
+      "access": "read",
+      "risk": "none",
+      "id": "comment.list",
+      "title": "评论互动 / 评论列表",
+      "summary": "Comment list",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for list",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "page-size",
+          "type": "int",
+          "description": "Items per page (1-50) (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "page-token",
+          "type": "string",
+          "description": "Numeric pagination cursor (default \"0\")",
+          "internal": false
+        },
+        {
+          "flag": "video-id",
+          "type": "string",
+          "description": "Video ID",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "comment",
+        "reply-list"
+      ],
+      "label": "评论回复",
+      "group": "comment",
+      "groupLabel": "评论互动",
+      "icon": "MessageSquare",
+      "access": "read",
+      "risk": "none",
+      "id": "comment.reply-list",
+      "title": "评论互动 / 评论回复",
+      "summary": "Comment reply-list",
+      "flags": [
+        {
+          "flag": "comment-id",
+          "type": "string",
+          "description": "Comment ID",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for reply-list",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "page-size",
+          "type": "int",
+          "description": "Items per page (1-50) (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "page-token",
+          "type": "string",
+          "description": "Numeric pagination cursor (default \"0\")",
+          "internal": false
+        },
+        {
+          "flag": "video-id",
+          "type": "string",
+          "description": "Video ID",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "comment",
+        "create"
+      ],
+      "label": "发表评论",
+      "group": "comment",
+      "groupLabel": "评论互动",
+      "icon": "MessageSquare",
+      "access": "write",
+      "risk": "high",
+      "id": "comment.create",
+      "title": "评论互动 / 发表评论",
+      "summary": "Comment create",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for create",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "text",
+          "type": "string",
+          "description": "Comment text",
+          "internal": false
+        },
+        {
+          "flag": "text-file",
+          "type": "string",
+          "description": "UTF-8 text file or - for stdin",
+          "internal": false
+        },
+        {
+          "flag": "video-id",
+          "type": "string",
+          "description": "Video ID",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "comment",
+        "reply"
+      ],
+      "label": "回复评论",
+      "group": "comment",
+      "groupLabel": "评论互动",
+      "icon": "MessageSquare",
+      "access": "write",
+      "risk": "high",
+      "id": "comment.reply",
+      "title": "评论互动 / 回复评论",
+      "summary": "Comment reply",
+      "flags": [
+        {
+          "flag": "comment-id",
+          "type": "string",
+          "description": "Comment ID",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for reply",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "text",
+          "type": "string",
+          "description": "Comment text",
+          "internal": false
+        },
+        {
+          "flag": "text-file",
+          "type": "string",
+          "description": "UTF-8 text file or - for stdin",
+          "internal": false
+        },
+        {
+          "flag": "video-id",
+          "type": "string",
+          "description": "Video ID",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "profile"
+      ],
+      "label": "个人资料",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.profile",
+      "title": "个人数据 / 个人资料",
+      "summary": "Get user profile",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "extra",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for profile",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "likes"
+      ],
+      "label": "喜欢列表",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.likes",
+      "title": "个人数据 / 喜欢列表",
+      "summary": "List user likes",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "extra",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for likes",
+          "internal": true
+        },
+        {
+          "flag": "max-time",
+          "type": "int",
+          "description": "Exclusive upper timestamp (defaults to now)",
+          "internal": false
+        },
+        {
+          "flag": "min-time",
+          "type": "int",
+          "description": "Inclusive lower timestamp",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "favorites"
+      ],
+      "label": "收藏列表",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.favorites",
+      "title": "个人数据 / 收藏列表",
+      "summary": "List user favorites",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "extra",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for favorites",
+          "internal": true
+        },
+        {
+          "flag": "max-time",
+          "type": "int",
+          "description": "Exclusive upper timestamp (defaults to now)",
+          "internal": false
+        },
+        {
+          "flag": "min-time",
+          "type": "int",
+          "description": "Inclusive lower timestamp",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "mutuals"
+      ],
+      "label": "互相关注",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.mutuals",
+      "title": "个人数据 / 互相关注",
+      "summary": "List mutually followed users",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "Maximum users per page (server default 5) (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for mutuals",
+          "internal": true
+        },
+        {
+          "flag": "offset",
+          "type": "int",
+          "description": "Pagination offset",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "following"
+      ],
+      "label": "关注列表",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.following",
+      "title": "个人数据 / 关注列表",
+      "summary": "List the authorized user's followings",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 5)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "extra",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for following",
+          "internal": true
+        },
+        {
+          "flag": "max-time",
+          "type": "int",
+          "description": "max-time",
+          "internal": false
+        },
+        {
+          "flag": "min-time",
+          "type": "int",
+          "description": "min-time",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "user",
+        "follower-count"
+      ],
+      "label": "粉丝数量",
+      "group": "user",
+      "groupLabel": "个人数据",
+      "icon": "UserRound",
+      "access": "read",
+      "risk": "none",
+      "id": "user.follower-count",
+      "title": "个人数据 / 粉丝数量",
+      "summary": "Get the authorized user's current public follower count",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for follower-count",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "history",
+        "video"
+      ],
+      "label": "观看历史",
+      "group": "history",
+      "groupLabel": "浏览记录",
+      "icon": "History",
+      "access": "read",
+      "risk": "none",
+      "id": "history.video",
+      "title": "浏览记录 / 观看历史",
+      "summary": "List video viewing history",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "extra",
+          "type": "string",
+          "description": "extra",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for video",
+          "internal": true
+        },
+        {
+          "flag": "max-time",
+          "type": "int",
+          "description": "Exclusive upper timestamp (defaults to now)",
+          "internal": false
+        },
+        {
+          "flag": "min-time",
+          "type": "int",
+          "description": "Inclusive lower timestamp",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "history",
+        "live"
+      ],
+      "label": "直播历史",
+      "group": "history",
+      "groupLabel": "浏览记录",
+      "icon": "History",
+      "access": "read",
+      "risk": "none",
+      "id": "history.live",
+      "title": "浏览记录 / 直播历史",
+      "summary": "List live viewing history",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "cursor",
+          "type": "int",
+          "description": "cursor",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for live",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "history",
+        "comment"
+      ],
+      "label": "评论历史",
+      "group": "history",
+      "groupLabel": "浏览记录",
+      "icon": "History",
+      "access": "read",
+      "risk": "none",
+      "id": "history.comment",
+      "title": "浏览记录 / 评论历史",
+      "summary": "List comment history",
+      "flags": [
+        {
+          "flag": "app-id",
+          "type": "int",
+          "description": "app-id (default 1128)",
+          "internal": false
+        },
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "end-time",
+          "type": "int",
+          "description": "end-time",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for comment",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "start-time",
+          "type": "int",
+          "description": "start-time",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "history",
+        "search"
+      ],
+      "label": "搜索历史",
+      "group": "history",
+      "groupLabel": "浏览记录",
+      "icon": "History",
+      "access": "read",
+      "risk": "none",
+      "id": "history.search",
+      "title": "浏览记录 / 搜索历史",
+      "summary": "List search history",
+      "flags": [
+        {
+          "flag": "count",
+          "type": "int",
+          "description": "count (default 20)",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "end-time",
+          "type": "int",
+          "description": "end-time",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for search",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "start-time",
+          "type": "int",
+          "description": "start-time",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "create"
+      ],
+      "label": "创建分身",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "critical",
+      "id": "avatar.create",
+      "title": "AI 分身 / 创建分身",
+      "summary": "先创建对话 bot，再创建分身",
+      "flags": [
+        {
+          "flag": "async-generate-profile",
+          "type": "bool",
+          "description": "async-generate-profile (default true)",
+          "internal": false
+        },
+        {
+          "flag": "biz-extra",
+          "type": "string",
+          "description": "透传给业务接口的标识 JSON 对象（JSON 或 @FILE） (default \"{\\\"source\\\":\\\"douyin_cli\\\"}\")",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for create",
+          "internal": true
+        },
+        {
+          "flag": "ignore-auth-check",
+          "type": "bool",
+          "description": "ignore-auth-check (default true)",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "profile",
+          "type": "string",
+          "description": "可选人设；省略时按已发布视频生成；使用自填人设时同时设置 --async-generate-profile=false",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "high-code-avatar",
+        "get"
+      ],
+      "label": "查询分身与代码包",
+      "group": "high-code-avatar",
+      "groupLabel": "自建 Agent",
+      "icon": "Code2",
+      "access": "read",
+      "risk": "none",
+      "id": "high-code-avatar.get",
+      "title": "自建 Agent / 查询分身与代码包",
+      "summary": "查询分身、模板或已发布代码包供二次开发",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "完整 OpenAPI JSON（JSON、@FILE 或 -）",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for get",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "self",
+        "update"
+      ],
+      "label": "检查与更新",
+      "group": "self",
+      "groupLabel": "更新维护",
+      "icon": "RefreshCw",
+      "access": "write",
+      "risk": "low",
+      "id": "self.update",
+      "title": "更新维护 / 检查与更新",
+      "summary": "Check for updates or install the latest version",
+      "flags": [
+        {
+          "flag": "check",
+          "type": "bool",
+          "description": "Check only; do not install",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for update",
+          "internal": true
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "agreement",
+        "confirm"
+      ],
+      "label": "同意协议",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "critical",
+      "id": "avatar.agreement.confirm",
+      "title": "AI 分身 / 同意协议",
+      "summary": "确认同意创建分身的法律协议",
+      "flags": [
+        {
+          "flag": "agreed",
+          "type": "bool",
+          "description": "已阅读并明确同意创建分身的法律协议",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for confirm",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "biz",
+        "runtime",
+        "update"
+      ],
+      "label": "切换场景运行时",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "high",
+      "id": "avatar.biz.runtime.update",
+      "title": "AI 分身 / 切换场景运行时",
+      "summary": "切换场景运行时，保留原有开通状态",
+      "flags": [
+        {
+          "flag": "biz-id",
+          "type": "string",
+          "description": "要切换运行时的已有场景",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for update",
+          "internal": true
+        },
+        {
+          "flag": "is-douyin-cli-external-biz-id",
+          "type": "bool",
+          "description": "必选场景运行时：true 使用外部自建 Agent，false 使用抖音内部服务",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "biz",
+        "list"
+      ],
+      "label": "查询已开通场景",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "read",
+      "risk": "none",
+      "id": "avatar.biz.list",
+      "title": "AI 分身 / 查询已开通场景",
+      "summary": "查看分身已开通的功能",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for list",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "source",
+          "type": "int",
+          "description": "场景操作来源，固定为 3（抖音 CLI），默认 3；与分身运行时 source 不同 (default 3)",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "biz",
+        "activate"
+      ],
+      "label": "开通场景",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "critical",
+      "id": "avatar.biz.activate",
+      "title": "AI 分身 / 开通场景",
+      "summary": "开通分身功能",
+      "flags": [
+        {
+          "flag": "biz-id",
+          "type": "string",
+          "description": "要开通或关闭的功能：comment（评论）、format（Format 聊天）、im_doppe_single_chat（私信）、im_group_chat（群聊）",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "disable-avatar-entry",
+          "type": "bool",
+          "description": "disable-avatar-entry",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for activate",
+          "internal": true
+        },
+        {
+          "flag": "is-douyin-cli-external-biz-id",
+          "type": "bool",
+          "description": "开通场景时选择服务：true 使用外部自建 Agent，false（默认）使用抖音内部服务",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "source",
+          "type": "int",
+          "description": "场景操作来源，固定为 3（抖音 CLI），默认 3；与分身运行时 source 不同 (default 3)",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "biz",
+        "close"
+      ],
+      "label": "关闭场景",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "critical",
+      "id": "avatar.biz.close",
+      "title": "AI 分身 / 关闭场景",
+      "summary": "关闭分身功能",
+      "flags": [
+        {
+          "flag": "biz-id",
+          "type": "string",
+          "description": "要开通或关闭的功能：comment（评论）、format（Format 聊天）、im_doppe_single_chat（私信）、im_group_chat（群聊）",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for close",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "source",
+          "type": "int",
+          "description": "场景操作来源，固定为 3（抖音 CLI），默认 3；与分身运行时 source 不同 (default 3)",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "profile",
+        "get"
+      ],
+      "label": "查询人设",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "read",
+      "risk": "none",
+      "id": "avatar.profile.get",
+      "title": "AI 分身 / 查询人设",
+      "summary": "查询分身在线人设",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for get",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "profile",
+        "update"
+      ],
+      "label": "更新人设",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "high",
+      "id": "avatar.profile.update",
+      "title": "AI 分身 / 更新人设",
+      "summary": "更新分身人设",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for update",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "profile",
+          "type": "string",
+          "description": "profile",
+          "internal": false
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "voice",
+        "config"
+      ],
+      "label": "录音配置",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "read",
+      "risk": "none",
+      "id": "avatar.voice.config",
+      "title": "AI 分身 / 录音配置",
+      "summary": "获取录音与默认试听文案",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for config",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "voice",
+        "create"
+      ],
+      "label": "创建音色",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "high",
+      "id": "avatar.voice.create",
+      "title": "AI 分身 / 创建音色",
+      "summary": "上传录音并异步创建和保存分身音色",
+      "flags": [
+        {
+          "flag": "audio-data",
+          "type": "string",
+          "description": "音频 Base64 或 @FILE（原文件 1 字节至 8 MiB）",
+          "internal": false
+        },
+        {
+          "flag": "audio-format",
+          "type": "string",
+          "description": "音频真实格式：m4a、mp3 或 wav，默认 m4a (default \"m4a\")",
+          "internal": false
+        },
+        {
+          "flag": "audio-text",
+          "type": "string",
+          "description": "本次录音实际朗读或转录的文本，可省略",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for create",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "voice",
+        "query"
+      ],
+      "label": "查询音色",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "read",
+      "risk": "none",
+      "id": "avatar.voice.query",
+      "title": "AI 分身 / 查询音色",
+      "summary": "查询本人已保存音色与生成状态",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for query",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "avatar",
+        "voice",
+        "preview"
+      ],
+      "label": "试听音色",
+      "group": "avatar",
+      "groupLabel": "AI 分身",
+      "icon": "Bot",
+      "access": "write",
+      "risk": "low",
+      "id": "avatar.voice.preview",
+      "title": "AI 分身 / 试听音色",
+      "summary": "使用已保存音色合成试听音频",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "Complete OpenAPI parameters (JSON, @FILE or -)",
+          "internal": false
+        },
+        {
+          "flag": "debug",
+          "type": "bool",
+          "description": "Print redacted curl request",
+          "internal": true
+        },
+        {
+          "flag": "debug-unsafe",
+          "type": "bool",
+          "description": "Print curl including credentials",
+          "internal": true
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for preview",
+          "internal": true
+        },
+        {
+          "flag": "input",
+          "type": "string",
+          "description": "自定义试听文案（最多 500 个字符）；省略或空字符串使用默认文案",
+          "internal": false
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "high-code-avatar",
+        "code",
+        "upload"
+      ],
+      "label": "上传代码包",
+      "group": "high-code-avatar",
+      "groupLabel": "自建 Agent",
+      "icon": "Code2",
+      "access": "write",
+      "risk": "high",
+      "id": "high-code-avatar.code.upload",
+      "title": "自建 Agent / 上传代码包",
+      "summary": "上传 ZIP 代码包（最大 20 MiB）",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "完整 OpenAPI JSON（JSON、@FILE 或 -）",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "file",
+          "type": "string",
+          "description": "本地 ZIP 文件路径",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for upload",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "high-code-avatar",
+        "publish",
+        "start"
+      ],
+      "label": "开始发布",
+      "group": "high-code-avatar",
+      "groupLabel": "自建 Agent",
+      "icon": "Code2",
+      "access": "write",
+      "risk": "high",
+      "id": "high-code-avatar.publish.start",
+      "title": "自建 Agent / 开始发布",
+      "summary": "受理异步发布（不等待部署完成）",
+      "flags": [
+        {
+          "flag": "code-artifact-url",
+          "type": "string",
+          "description": "上传或查询接口返回的代码包 URL",
+          "internal": false
+        },
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "完整 OpenAPI JSON（JSON、@FILE 或 -）",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for start",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    },
+    {
+      "path": [
+        "high-code-avatar",
+        "publish",
+        "status"
+      ],
+      "label": "发布进度",
+      "group": "high-code-avatar",
+      "groupLabel": "自建 Agent",
+      "icon": "Code2",
+      "access": "read",
+      "risk": "none",
+      "id": "high-code-avatar.publish.status",
+      "title": "自建 Agent / 发布进度",
+      "summary": "查询该用户最近一次发布进度",
+      "flags": [
+        {
+          "flag": "data",
+          "type": "string",
+          "description": "完整 OpenAPI JSON（JSON、@FILE 或 -）",
+          "internal": false
+        },
+        {
+          "flag": "dry-run",
+          "type": "bool",
+          "description": "Preview without sending",
+          "internal": false
+        },
+        {
+          "flag": "help",
+          "type": "bool",
+          "description": "help for status",
+          "internal": true
+        },
+        {
+          "flag": "output",
+          "type": "string",
+          "description": "Output format (json) (default \"json\")",
+          "internal": true
+        },
+        {
+          "flag": "yes",
+          "type": "bool",
+          "description": "Confirm write operation",
+          "internal": false
+        }
+      ]
+    }
+  ],
+  "source": "captured-help"
+}
